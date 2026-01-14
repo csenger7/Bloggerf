@@ -1,0 +1,21 @@
+﻿<Window x:Class="bloglinq.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Blogglinq" Height="500" Width="700">
+
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0">
+            <Button Content="Blogger Regisztráció" Click="OpenRegister_Click" Margin="5"/>
+            <Button Content="Bloggerek száma" Click="BloggerCount_Click" Margin="5"/>
+            <Button Content="Blogger nevek és emailek" Click="BloggerNamesEmails_Click" Margin="5"/>
+            <Button Content="Legrégebbi blogger" Click="OldestBlogger_Click" Margin="5"/>
+        </StackPanel>
+
+        <ListBox Name="OutputList" Grid.Column="1" Margin="10"/>
+    </Grid>
+</Window>
